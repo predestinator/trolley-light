@@ -1,0 +1,6 @@
+[
+  {"hex": "01e9030000c3010c0003da", "trolley_id": 1001, "batt_mv": 3900, "last_night_ok": true, "low_batt": false, "nights_lit": 12, "strobes_last_night": 3},
+  {"hex": "01ea030000a6031e000041", "trolley_id": 1002, "batt_mv": 3320, "last_night_ok": true, "low_batt": true, "nights_lit": 30, "strobes_last_night": 0},
+  {"hex": "01eb030000cd0002000049", "trolley_id": 1003, "batt_mv": 4100, "last_night_ok": false, "low_batt": false, "nights_lit": 2, "strobes_last_night": 0},
+  {"hex": "01ffffffffff01ffffff77", "trolley_id": 4294967295, "batt_mv": 5100, "last_night_ok": true, "low_batt": false, "nights_lit": 65535, "strobes_last_night": 255}
+]
